@@ -85,3 +85,8 @@ mlruns/
 AGENTS.md
 GEMINI.md
 .gstack/
+
+# codex CLI local state — but keep repo-tracked skills
+.codex/
+!.codex/skills/
+!.codex/skills/**
